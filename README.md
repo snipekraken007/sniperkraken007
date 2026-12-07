@@ -91,4 +91,4 @@ Computer Science student  with interest in
     <img src="https://pages.awseducate.com/rs/773-JYK-169/images/AWSEBadge.png" alt="AWS Educate Badge" width="120" />
   </a>
 </p>
-
+[![My GitWrapped](https://wrapmeup.vercel.app/api/card/shravanramakunja.png?size=wide&year=2026)](https://wrapmeup.vercel.app/shravanramakunja?year=2026)
